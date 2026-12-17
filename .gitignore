@@ -2,3 +2,4 @@
 build/
 local.properties
 app/src/main/assets/three.min.js
+app/src/main/assets/peerjs.min.js

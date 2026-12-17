@@ -16,6 +16,8 @@ jobs:
           java-version: '17'
       - name: Download three.js (offline copy for the game)
         run: curl -fsSL https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js -o app/src/main/assets/three.min.js
+      - name: Download PeerJS (online multiplayer fallback)
+        run: curl -fsSL https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js -o app/src/main/assets/peerjs.min.js
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
